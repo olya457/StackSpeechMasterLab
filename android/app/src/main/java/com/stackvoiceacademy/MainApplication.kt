@@ -1,4 +1,4 @@
-package com.stackpresentationlab
+package com.stackvoiceacademy
 
 import android.app.Application
 import com.facebook.react.PackageList
