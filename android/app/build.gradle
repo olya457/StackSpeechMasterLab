@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.stackspeech.master.lab"
+    namespace "com.stackpresentationlab"
     defaultConfig {
-        applicationId "com.stackspeech.master.lab"
+        applicationId "com.stackpresentationlab"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

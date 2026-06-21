@@ -1,4 +1,4 @@
-package com.stackspeech.master.lab
+package com.stackpresentationlab
 
 import android.app.Application
 import com.facebook.react.PackageList

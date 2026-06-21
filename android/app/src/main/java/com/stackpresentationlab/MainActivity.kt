@@ -1,4 +1,4 @@
-package com.stackspeech.master.lab
+package com.stackpresentationlab
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

@@ -1,9 +1,9 @@
 import {Platform} from 'react-native';
 
 export const colors = {
-  background: '#001c29',
-  backgroundSoft: '#023345',
-  backgroundBright: '#087fe5',
+  background: '#151d5aff',
+  backgroundSoft: '#4c6169ff',
+  backgroundBright: '#0b3051ff',
   card: '#063442',
   cardSoft: '#103f50',
   cardStrong: '#0a5fa8',
